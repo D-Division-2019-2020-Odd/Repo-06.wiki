@@ -1,7 +1,7 @@
 # IPL
 ## ESCN
 [SPORTS](https://www.hotstar.com/sports/cricket
-### RCB
+### ![320px-Ipl svg](https://user-images.githubusercontent.com/54389096/63610054-19622580-c5f6-11e9-9954-cd1156773af0.png)
 |SL NO|NAME|J NO|
 |--|--|--| 
 |1|VIRAT KOHLI|18|
@@ -14,4 +14,4 @@
 |8|NATHAN COUNTER NILE|38|
 |9|WASHINGTON SUNDAR|9|
 |10|YUZVENDRA CHAHAL|6|
-|11|
+|11|KULWANT KHEJROLIYA|11|
