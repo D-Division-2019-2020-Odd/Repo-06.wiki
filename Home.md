@@ -1,5 +1,5 @@
 # IPL
-## ESCN
+## RCB
 [SPORTS](https://www.hotstar.com/sports/cricket
 ### ![320px-Ipl svg](https://user-images.githubusercontent.com/54389096/63610054-19622580-c5f6-11e9-9954-cd1156773af0.png)
 |SL NO|NAME|J NO|
