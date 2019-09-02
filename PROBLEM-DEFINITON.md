@@ -14,13 +14,13 @@ One of the warehouses in your town likes to go for automation of loading and unl
 |Portable or fixed|--|--|--|--|
 |Minimum hours it should work|--|--|--|--|
 |What kind of load it should lift|--|--|--|--|
-|How much load it can lift?|--|--|--|--|
+|How much load it has to lift?|--|--|--|--|
 |Where these machines are used?|--|--|--|--|
 |How much distance should machine travel?|--|--|--|--|
 |From which material machine should me made?|--|--|--|--|
-|Maximum load it can carry?|--|--|--|--|
-|Maximum distance it can travel?|--|--|--|--|
-|Maximum hours it can work?|--|--|--|--|
+|what is the maximum height it should carry the load?|--|--|--|--|
+|How much time it should consume to load?|--|--|--|--|
+|What should be the weight of the machine?|--|--|--|--|
 
 ## IDENTIFYING CLIENT'S OBJECTIVES
 STEP:Prepare a list of design objectives
