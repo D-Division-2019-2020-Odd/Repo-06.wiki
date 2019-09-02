@@ -46,10 +46,10 @@ Priorty among various objectives is set through a technique called pair wise com
 |made up of metal|1|0|0|1|**|2|
 
 Rank the objectives in order of decreasing value of importance and the  list is
- 1.Portable
- 2.It should lift boxes
- 3.Used in toy shops and it should be made of metal
- 4.User friendly
+ 1. Portable
+ 2. It should lift boxes
+ 3. Used in toy shops and it should be made of metal
+ 4. User friendly
 
 
 ## PROBLEM DEFINITON VERSION 1.1
@@ -77,4 +77,4 @@ One of the warehouses in your town likes to go for  loading and unloading of goo
 
 ## PROBLEM DEFINITION VERSION 1.3
 
-One of the warehouses in your town likes to go for  loading and unloading of goods .Machine should be portable.Such that it should lift boxes in toy shops and it should be made up of metal.Prepare a user friendly machine that detects when goods vehicle is parked and then loads or unloads the goods as per the requirment.Size of the machine is 2-3feet and costs about 3000 rupees.It should work atlest 2 hours and should lift minimum 2 kg of load.Machine should travel maximum 100meter and should lift weight 3-feet heightand also weight  the machine should be 3 kg.
+One of the warehouses in your town likes to go for Remote control of  loading and unloading of goods .Machine should be portable.Such that it should lift boxes in toy shops and it should be made up of metal.Prepare a user friendly machine that detects when goods vehicle is parked and then loads or unloads the goods as per the requirment.Size of the machine is 2-3feet and costs about 3000 rupees.It should work atlest 2 hours and should lift minimum 2 kg of load.Machine should travel maximum 100meter and should lift weight 3-feet heightand also weight  the machine should be 3 kg.
