@@ -41,9 +41,9 @@ Priorty among various objectives is set through a technique called pair wise com
 |--|--|--|--|--|--|--|
 |user friendly|**|0|0|0|1|1|
 |portable|1|**|1|1|1|4|
-|it should lift boxes|1|1|**|0|0|2|
-|used in toy shops|1|1|1|**|0|3|
-|made up of metal|1|0|0|1|**|2|
+|it should lift boxes|0|0|**|1|1|2|
+|used in toy shops|0|1|1|**|1|3|
+|made up of metal|0|0|1|1|**|2|
 
 Rank the objectives in order of decreasing value of importance and the  list is
  1. Portable
