@@ -1,8 +1,15 @@
-## Inputs and outputs of the machine.
+## INPUTS AND OUTPUTS OF THE MACHINE
 
 |S.N|Input|output|
 |--|--|--|
-||Remote control|Funtions as loading and unloading|
-||Electrical energy|Sound|
+|1|Remote control| loads and unloads the goods|
+|2|Electrical energy|Sound|
 
+##   BLACK BOX MODEL
+
+||          Inputs |                          Outputs|
+|--|--|--|
+|Data|      Remote control |                  loads and unloads the goods|
+|Energy|    Electrical energy|                sound|
  
+
