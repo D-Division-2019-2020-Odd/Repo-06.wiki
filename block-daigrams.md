@@ -14,10 +14,10 @@
  
 ## FUNCTIONS OF THE SYSTEM
 
-1.Loads and unloads goods
-2.It stacks goods 
-3.It sense goods
-4.Steer in all directions
+1. Loads and unloads goods
+2. It stacks goods 
+3. It sense goods
+4. Steer in all directions
 
 ## Function tree
 
