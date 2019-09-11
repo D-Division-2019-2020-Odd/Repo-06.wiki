@@ -7,8 +7,7 @@
 
 ##   BLACK BOX MODEL
 
-![](https://user-images.githubusercontent.com/54395845/64683938-d632fe00-d4a1-11e9-8f26-9a4275aba1f0.png)
-
+![](https://user-images.githubusercontent.com/54395845/64684949-b6043e80-d4a3-11e9-8cfb-f9e25e6726a2.png)
  
 ## FUNCTIONS OF THE SYSTEM
 
