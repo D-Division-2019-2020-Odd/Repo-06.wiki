@@ -2,7 +2,7 @@
 
 |S.N|Input|output|
 |--|--|--|
-|1|Remote control| loads and unloads the goods|
+|1|Directions| loads and unloads the goods|
 |2|Electrical energy|Sound|
 
 ##   BLACK BOX MODEL
