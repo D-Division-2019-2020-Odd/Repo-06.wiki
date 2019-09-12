@@ -39,7 +39,7 @@
 |Sense|machine sense the goods|
 |loading and unloading goods|machine loads the goods|
 ||machine unloads the goods|
-|Stack the goods|machine stacks the work|
+|Stack the goods|machine stacks the goods|
 
 
 
