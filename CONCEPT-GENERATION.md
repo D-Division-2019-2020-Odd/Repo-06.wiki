@@ -33,7 +33,7 @@
 ![Glass box](https://user-images.githubusercontent.com/54389096/64888188-eefd0880-d687-11e9-9664-ef144ebd6ed2.png)
 
 
-Morphological Chart:
+## Morphological Chart:
 
 
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
