@@ -1,4 +1,4 @@
-## INPUTS AND OUTPUTS OF THE MACHINE
+## ## INPUTS AND OUTPUTS OF THE MACHINE
 
 |S.N|Input|output|
 |--|--|--|
@@ -37,6 +37,11 @@ Morphological Chart:
 |Steering in all directions|Gear drives|Remote control|DC motor|Mobile control|
 |Sensing of objects|IR sensor|Ultrasonic sensor|Touch sensor|Proximity sensor|
 |Lifting of goods|Metal type|Wood type|Fibre type|Plastic type| 
+
+## Glass Box Representation
+
+
+
 
 
 
