@@ -10,19 +10,19 @@
 ![](https://user-images.githubusercontent.com/54395845/64684949-b6043e80-d4a3-11e9-8cfb-f9e25e6726a2.png)
  
 |USER ACTION |SYSTEM BEHAVIOUR|
-|--|--|
-|1.User provide electrical energy|machine produce sound|
-|2.user starts the machine|machine starts |
-|3.user provide directions|moves in given direction|
-|4.right direction|moves right|
-|5.left direction|moves left|
-|6.forward direction|moves forward|
-|7.backward direction|moves backward|
-|8.user provide code to sense the goods|machine sense the goods|
-|9.user commands the loading of goods|machine lifts the goods|
-|10.user commands unloading of goods|machine unloads the goods|
-|11.user commands to stack the goods|machine stack the goods|
-|12.user stops the machine|machine stops working|
+|--|--|--|
+|1|User provide electrical energy|Machine produce sound|
+|2|User starts the machine|Machine starts |
+|3|User provide directions|Moves in given direction|
+|4|Right direction|Moves right|
+|5|Left direction|Moves left|
+|6|Forward direction|Moves forward|
+|7|Backward direction|Moves backward|
+|8|User provide code to sense the goods|Machine sense the goods|
+|9|User commands the loading of goods|Machine lifts the goods|
+|10|User commands unloading of goods|Machine unloads the goods|
+|11|User commands to stack the goods|Machine stack the goods|
+|12|User stops the machine|Machine stops working|
 
 ## FUNCTION TREE
 
