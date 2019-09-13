@@ -38,7 +38,7 @@ Morphological Chart:
 
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |---|---|---|---|---|
-|Loading/Unloading|mechanical|Hook|Belt drive|Fork|
+|Loading/Unloading|Mechanical hand|Hook|Belt drive|Fork|
 |Steering in all directions|Gear drives|Remote control|DC motor|Mobile control|
 |Sensing of objects|IR sensor|Ultrasonic sensor|Touch sensor|Proximity sensor|
 |Lifting of goods|Metal type|Wood type|Fibre type|Plastic type| 
