@@ -9,7 +9,7 @@
 
 ![](https://user-images.githubusercontent.com/54395845/64684949-b6043e80-d4a3-11e9-8cfb-f9e25e6726a2.png)
  
-|USER ACTION |SYSTEM BEHAVIOUR|
+|SN|USER ACTION |SYSTEM BEHAVIOUR|
 |--|--|--|
 |1|User provide electrical energy|Machine produce sound|
 |2|User starts the machine|Machine starts |
