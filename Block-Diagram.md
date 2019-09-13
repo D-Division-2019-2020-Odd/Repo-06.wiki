@@ -26,24 +26,7 @@
 
 ## FUNCTION TREE
 
-|FUNCTIONS|SUB FUNCTIONS|
-|--|--|
-|Electrical energy|sound|
-|start and stop|machine starts working|
-||machine stops working|
-|Mobility|moves right|
-||moves right|
-||moves left|
-||moves forward|
-||moves backward|
-|Sense|machine sense the goods|
-|loading and unloading goods|machine loads the goods|
-||machine unloads the goods|
-|Stack the goods|machine stacks the goods|
-
-
-
-
+![Funtion tree](https://user-images.githubusercontent.com/54389096/64839711-15825b80-d616-11e9-814c-e6a92973bf05.png)
 
 
 
