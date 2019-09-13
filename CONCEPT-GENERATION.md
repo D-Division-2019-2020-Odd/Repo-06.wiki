@@ -33,7 +33,7 @@ Morphological Chart:
 
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |---|---|---|---|---|
-|Loading/Unloading|Crane|Hook|Hydraulics||
+|Loading/Unloading|Mechanical hand|Hook|Hydraulics|Fork lift|
 |Steering in all directions|Gear drives|Remote control|Jaw stick|Mobile control|
 |Sensing of objects|IR sensor|Ultrasonic sensor|Touch sensor|Proximity sensor|
 |Lifting of goods|Metal type|Wood type|Fibre type|Plastic type| 
