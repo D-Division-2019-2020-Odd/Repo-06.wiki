@@ -28,7 +28,15 @@
 
 ![Funtion tree](https://user-images.githubusercontent.com/54389096/64839711-15825b80-d616-11e9-814c-e6a92973bf05.png)
 
+Morphological Chart:
 
+
+|Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|---|---|---|---|---|
+|Loading/Unloading|Crane|Hook|Hydraulics||
+|Steering in all directions|Gear drives|Remote control|Jaw stick|Mobile control|
+|Sensing of objects|IR sensor|Ultrasonic sensor|Touch sensor|Proximity sensor|
+|Lifting of goods|Metal type|Wood type|Fibre type|Plastic type| 
 
 
 
