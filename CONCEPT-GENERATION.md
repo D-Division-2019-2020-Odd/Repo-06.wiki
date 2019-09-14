@@ -27,10 +27,11 @@
 ## FUNCTION TREE
 
 ![Funtion tree](https://user-images.githubusercontent.com/54389096/64839711-15825b80-d616-11e9-814c-e6a92973bf05.png)
-
+  
 ## Glassbox Representation
 
-![Glass box](https://user-images.githubusercontent.com/54389096/64888188-eefd0880-d687-11e9-9664-ef144ebd6ed2.png)
+![Glass box](https://user-images.githubusercontent.com/54409847/64903973-f9e38780-d6df-11e9-80b0-9efccf9a3eb4.png)
+
 
 
 ## Morphological Chart:
