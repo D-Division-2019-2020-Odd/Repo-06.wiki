@@ -30,7 +30,7 @@
   
 ## Glassbox Representation
 
-![Glass box](https://user-images.githubusercontent.com/54409847/64903973-f9e38780-d6df-11e9-80b0-9efccf9a3eb4.png)
+![](![Glass box](https://user-images.githubusercontent.com/54409847/64916346-f8769580-d799-11e9-9c7f-79a3bb564e34.png))
 
 
 
@@ -39,8 +39,8 @@
 
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |---|---|---|---|---|
-|Loading/Unloading|Mechanical hand|Hook|Belt drive|Fork|
-|Steering in all directions|Gear drives|Remote control|DC motor|Mobile control|
+|Loading/Unloading|Mechanical hand|Hook|Rack and Pinion|Fork|
+|Steering in all directions|Gear drives|Remote control|Servo motor|Mobile control|
 |Sensing of objects|IR sensor|Ultrasonic sensor|Touch sensor|Proximity sensor|
 |Lifting of goods|Metal type|Wood type|Fibre type|Plastic type| 
 
