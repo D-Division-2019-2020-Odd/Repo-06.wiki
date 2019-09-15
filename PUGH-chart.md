@@ -22,12 +22,12 @@
 
 |OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |--|--|--|--|--|--|
-|Stability|9||-|++|+|
-|Portable|8|||||
-|User friendly|8||0|--|-|
-|Remote control|6|||||
-|Ventiltion system|4|||||
-|Cost||||||
+|Stability|9|||datum||
+|Portable|8|||datum||
+|User friendly|8|||datum||
+|Remote control|6|||datum||
+|Ventiltion system|4|||datum||
+|Cost||||datum||
 |+Score||||||
 |-Score||||||
 |Total||||||
