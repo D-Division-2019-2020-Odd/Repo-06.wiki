@@ -25,8 +25,8 @@
 |12|User stops the machine|Machine stops working|
 
 ## FUNCTION TREE
+![Funtion tree](https://user-images.githubusercontent.com/54389096/64916333-7d14e400-d799-11e9-9999-811d61786df3.png)
 
-![Funtion tree](https://user-images.githubusercontent.com/54389096/64839711-15825b80-d616-11e9-814c-e6a92973bf05.png)
   
 ## Glassbox Representation
 
