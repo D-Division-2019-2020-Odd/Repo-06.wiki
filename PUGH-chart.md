@@ -27,7 +27,7 @@
 |User friendly|8|||datum||
 |Remote control|6|||datum||
 |Ventiltion system|4|||datum||
-|Cost||||datum||
+|Cost||||||
 |+Score||||||
 |-Score||||||
 |Total||||||
