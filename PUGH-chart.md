@@ -1,4 +1,9 @@
-## Conceptual Design (continued)
+# CONCEPTUAL DESIGN (Contd.)
+
+## design Idea 
+
+### 1.
+ 
 
 ## IDENTIFIED AND  PRIORTISED OBJECTIVES
 1. Stability
