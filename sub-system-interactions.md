@@ -2,7 +2,7 @@ sub system interactions##
 
 
 
-|--|--|--|--|
+ 
 |--|--|Loading and unloading unit|Sensing unit|
 |--|--|--|--|
 |locomotion unit|Material|yes|no|
@@ -18,7 +18,7 @@ sub system interactions##
 
 *We can achieve locomotion through giving some input
 
-|--|--|--|--|
+
 |--|--|locomotion unit|sensing unit|
 |--|--|--|--|
 |Loading and unloading unit|Material|yes|no|
@@ -31,7 +31,7 @@ sub system interactions##
 
 *It requires to locomotion
 
-|--|--|--|--|
+
 |--|--|loading and unloading unit|locomotion unit|
 |--|--|--|--|
 |Sensing|Material|no|no|
