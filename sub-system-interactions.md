@@ -1,16 +1,15 @@
-sub system interactions## 
+## sub system interactions 
 
 
 
  
-|--|--|Loading and unloading unit|Sensing unit|
+|  |  |Loading and unloading unit|Sensing unit|
 |--|--|--|--|
 |locomotion unit|Material|yes|no|
-|--|--|--|--|
-|--|Energy|Yes|No|
-|--|--|--|--|
-|--|Data|no|yes|
-|--|--|--|--|
+|  |Energy|yes|yes|
+|  |Data|no|yes|
+|  |Spatial|Yes|no|
+
 
 *For loading and unloading the goads we need material like for example wooden slab or any material and with help of it we can lift the goods
 
@@ -18,28 +17,37 @@ sub system interactions##
 
 *We can achieve locomotion through giving some input
 
+*their is a physical connection between loading and unloading and locomotion
 
-|--|--|locomotion unit|sensing unit|
+
+
+
+|  |  |locomotion unit|sensing unit|
 |--|--|--|--|
 |Loading and unloading unit|Material|yes|no|
-|--|--|--|--|
-|--|Energy|yes|no|
-|--|--|--|--|
-|--|Data|no|yes|
+|  |Energy|yes|yes|
+|  |Data|no|yes|
+|  |Spatial|yes|no|
 
-*As the battery is connected the energy will be transformed through which loading and unloading can occur
+*Their is a material transfer between loading and unloading and locomotion unit
 
-*It requires to locomotion
+*As the battery is connected their is conversion of energy and converts into transport energy
+
+*Their is a physical connection between loading and unloading and locomotion through which goods can be loaded and unloaded
+
+*As their is input given in the form of signals or coding through which loading and unloading occurs
 
 
-|--|--|loading and unloading unit|locomotion unit|
+
+
+
+|  |  |loading and unloading unit|locomotion unit|
 |--|--|--|--|
 |Sensing|Material|no|no|
-|--|--|--|--|
-|--|Energy|no|no|
-|--|--|--|--|
-|--|Data|yes|yes|
+|  |Energy|no|no|
+|  |Data|yes|yes|
+|  |Spatial|yes|no|
 
-*It requires data in the form of programme to load and unload the goods
+*It requires data in the form of program or codes or through arduino to load and unload the goods
 
-*It requires coding for locomotion
+*Their is a connection between sensing and loading and unloading through arduino
