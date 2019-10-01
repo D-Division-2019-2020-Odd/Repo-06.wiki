@@ -10,12 +10,29 @@
 
 
 
-
-
-
-
-
 ##  SUB SYSTEM INTERACTIONS
+
+### Interaction details
+
+###  *Material interactions:Solids,Liquids and gases that flow from one subsystem to next
+
+###  * Energy interactions:Energies that must be transmitted or shielded between subsystems
+
+### * Data interactions:Signals that must be processed from one subsystem to the next
+
+### * Spatial interactions:Geometrical dimensions,degrees of freedom,tolerances and constraints that must be maintained between the subsystems
+
+
+
+
+
+
+
+
+
+
+
+
 
 
  
@@ -27,11 +44,11 @@
 |  |Spatial|Yes|no|
 
 
-*For loading and unloading the goads we need material like for example wooden slab or any material and with help of it we can lift the goods
+*Their is a material transfer between loading,unloading and locomotion unit
 
-*With conversion of energy that is electrical energy loading and unloading occurs
+*With conversion of energy from electrical energy into mechanical energy loading and unloading occurs
 
-*We can achieve locomotion through giving some input
+*We can achieve locomotion through wheels
 
 *their is a physical connection between loading and unloading and locomotion
 
@@ -47,11 +64,11 @@
 
 *Their is a material transfer between loading and unloading and locomotion unit
 
-*As the battery is connected their is conversion of energy and converts into transport energy
+*As the battery is connected their is conversion of electrical energy into mechanical energy
 
 *Their is a physical connection between loading and unloading and locomotion through which goods can be loaded and unloaded
 
-*As their is input given in the form of signals or coding through which loading and unloading occurs
+*As their is input given in the form of  coding through which loading and unloading occurs
 
 
 
