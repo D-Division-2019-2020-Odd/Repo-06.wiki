@@ -1,3 +1,7 @@
+# 1. Clustering of sub-function and functions in to sub system in glass box/ funtion tree
+ ![FUNCTION TREE 2](https://user-images.githubusercontent.com/54389096/65945805-62f22b80-e452-11e9-9ad9-beed09167da0.png)
+
+
 ## IDENTIFIED LIST OF SUBSYSTEMS
 
 |SL NO|SUB SYSTEMS NAME|
