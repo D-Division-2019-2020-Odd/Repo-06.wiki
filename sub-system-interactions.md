@@ -44,13 +44,7 @@
 |  |Spatial|Yes|no|
 
 
-*Their is a material transfer between loading,unloading and locomotion unit
-
-*With conversion of energy from electrical energy into mechanical energy loading and unloading occurs
-
-*We can achieve locomotion through wheels
-
-*their is a physical connection between loading and unloading and locomotion
+*Their is a material transfer between loading,unloading and locomotion unit.With conversion of energy from electrical energy into mechanical energy loading and unloading occurs.We can achieve locomotion through wheels.Their is a physical connection between loading and unloading and locomotion
 
 
 
@@ -62,13 +56,7 @@
 |  |Data|no|yes|
 |  |Spatial|yes|no|
 
-*Their is a material transfer between loading and unloading and locomotion unit
-
-*As the battery is connected their is conversion of electrical energy into mechanical energy
-
-*Their is a physical connection between loading and unloading and locomotion through which goods can be loaded and unloaded
-
-*As their is input given in the form of  coding through which loading and unloading occurs
+*Their is a material transfer between loading and unloading and locomotion unit.As the battery is connected their is conversion of electrical energy into mechanical energy.Their is a physical connection between loading and unloading and locomotion through which goods can be loaded and unloaded.As their is input given in the form of  coding through which loading and unloading occurs
 
 
 
@@ -79,8 +67,6 @@
 |Sensing|Material|no|no|
 |  |Energy|no|no|
 |  |Data|yes|yes|
-|  |Spatial|yes|no|
+|  |Spatial|yes|yes|
 
-*It requires data in the form of program or codes or through arduino to load and unload the goods
-
-*Their is a connection between sensing and loading and unloading through arduino
+*It requires data in the form of program or codes or through arduino to load and unload the goods.Their is a connection between sensing and loading and unloading through arduino
