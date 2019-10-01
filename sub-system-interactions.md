@@ -1,5 +1,21 @@
-## sub system interactions 
+## IDENTIFIED LIST OF SUBSYSTEMS
 
+|SL NO|SUB SYSTEMS NAME|
+|--|--|
+|1|Locomotion unit|
+|2|Loading and unloading unit|
+|3|sensing unit|
+
+
+
+
+
+
+
+
+
+
+##  SUB SYSTEM INTERACTIONS
 
 
  
