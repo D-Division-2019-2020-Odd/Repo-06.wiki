@@ -1,4 +1,14 @@
-  
+  ## SUBSYSTEM 1
+
+
+![](![image](https://user-images.githubusercontent.com/54395845/68633571-63cdb100-0518-11ea-92fc-71d7df4f97e6.png))
+
+## SUBSYSTEM 2
+
+![image](https://user-images.githubusercontent.com/54395845/68633626-97104000-0518-11ea-8f2a-570a1d66fc04.png)
+
+
+
 ## 3-D MODEL OF LOADING AND UNLOADING UNIT
 
                        
