@@ -22,6 +22,22 @@
 
  ![Screenshot (6)](https://user-images.githubusercontent.com/54395845/68580463-70acbf00-049c-11ea-943b-a6c18d8d0fd0.png)
 
+
+
+## State flow
+
+
+![](https://user-images.githubusercontent.com/54395845/69977247-7bfd8280-1550-11ea-9954-fc4c3476489f.png)
+
+  
+![](https://user-images.githubusercontent.com/54395845/69977422-c8e15900-1550-11ea-948f-a3e29f662ca6.png)
+
+
+![](https://user-images.githubusercontent.com/54395845/69976598-41dfb100-154f-11ea-92b1-1961c8db4317.png)
+
+
+
+
 ### Bill of Materials
 
 |SL no|Part name|Materials with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
@@ -35,7 +51,5 @@
 |7|small L clamp|||2||
 |8|big C channel|||3||
 |9|washers|||4||
-
-
 
 
