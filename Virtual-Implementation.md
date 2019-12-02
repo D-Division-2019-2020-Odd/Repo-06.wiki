@@ -35,3 +35,6 @@
 |7|small L clamp|||2||
 |8|big C channel|||3||
 |9|washers|||4||
+
+
+![](![image](https://user-images.githubusercontent.com/54395845/69965480-5e252300-153a-11ea-9c94-0af26619a727.png))
