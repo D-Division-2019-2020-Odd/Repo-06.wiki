@@ -1,4 +1,4 @@
-  ## SUBSYSTEM 1
+
 ### LOCOMOTION UNIT
 
 ![image](https://user-images.githubusercontent.com/54395845/68633747-06862f80-0519-11ea-90e1-5340f22cc5ec.png)
@@ -37,4 +37,5 @@
 |9|washers|||4||
 
 
-![](![image](https://user-images.githubusercontent.com/54395845/69965480-5e252300-153a-11ea-9c94-0af26619a727.png))
+
+
