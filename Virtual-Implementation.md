@@ -38,18 +38,15 @@
 
 
 
-### Bill of Materials
+## BILL OF MATERIALS 
 
-|SL no|Part name|Materials with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
-|--|--|--|--|--|--|
-|1|valve|||1||
-|2|nuts|||2||
-|3|bolts|||2||
-|4|screw|||1||
-|5|dc motor|||5||
-|6|L clamp|||2||
-|7|small L clamp|||2||
-|8|big C channel|||3||
-|9|washers|||4||
-
+|SL.NO|SPRINT NO|NAME OF THE CONSUMABLE|SPECIFICATION AND QUANTITY|
+|--|--|--|--|
+|1|1|Alumimium c-channel|1cm*1cm*1cm*(2)|
+|2||L-clamp D|55m*16mm*1.8m(2)|
+|3||screw rod|8mm(1)|
+|4||acrylic sheet|80mm*80mm(4)|
+|5||nut amd bolt|M8 75mm(2)|
+|6||nylon rod|16mm(d) 5cm(1)| 
+|7||L-clamp|1 inch|
 
