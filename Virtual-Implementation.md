@@ -24,15 +24,15 @@
 
 
 
-## State flow
+## STATE FLOW OF LOCOMOTION UNIT
 
 
 ![](https://user-images.githubusercontent.com/54395845/69977247-7bfd8280-1550-11ea-9954-fc4c3476489f.png)
 
-  
+  ## STATE FLOW OF SCREW MECHANISM
 ![](https://user-images.githubusercontent.com/54395845/69977422-c8e15900-1550-11ea-948f-a3e29f662ca6.png)
 
-
+## OVERALL STATE FLOW  OF MODEL
 ![](https://user-images.githubusercontent.com/54395845/69976598-41dfb100-154f-11ea-92b1-1961c8db4317.png)
 
 
