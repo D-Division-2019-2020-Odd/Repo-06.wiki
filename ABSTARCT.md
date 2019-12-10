@@ -28,9 +28,7 @@
 4.CARRIAGE:-It serves as a base to the forklift. The coverageis fixed to the mast so that it mives upwards and downwards.
 
 5.MAST:- It is a vetical part that helps in lifting up and down
- the goods.
-
-           And one of the mechanism involved in our module is screw mechanism which helps in lifting goods up and down.
+ the goods.  And one of the mechanism involved in our module is screw mechanism which helps in lifting goods up and down.
 Locomotion is achieved through wheels which runs by DC motor and are able to control our prototype through simulink model
 which is build and deployed to aurdino. We have used MIT app through which we are controlling our prototype. 
 
