@@ -11,7 +11,7 @@
 
     *. truck frame
 
-    *. conterweight
+    *. counter weight
 
     *. carriage
 
