@@ -3,16 +3,20 @@
 
 ## NEED STATEMENT-Loading and unloading machine
 
-
-     We are able to achieve all the functions like stacking the goods steering in all directions and our main function loading and unloading of goods.
-     We are also able to achieve objectives such as stability,able to control our model through mobile app,it is user friendly,portable and also we are able to achieve all our constraints which we have mentioned in problem definition.
+ We are able to achieve all the functions like stacking the goods steering in all directions and our main function loading and unloading of good.We are also able to achieve objectives such as stability,able to control our model through mobile app,it is user friendly,portable and also we are able to achieve all our constraints which we have mentioned in problem definition.
 
  IN BRIEF
+
   our prototype consists of components
+
     *. truck frame
+
     *. conterweight
+
     *. carriage
+
     *. power source
+
     *. mast
 
 1.TRUCK FRAME:-which acts as the base of machine 
@@ -32,11 +36,15 @@ which is build and deployed to aurdino. We have used MIT app through which we ar
 
 
 We learnt many things from this course
+
   *. Role of an engineer and how he/she solves real world problems.
+
   *. We learnt many new apps and software like autodesk inventor,MIT app,gnatt,linkage,matlab (simulink model)etc.
+
   *. About engineering ethics.
+
   *. Team cordination,Restricting ourselves to deadlines.
 
-
+  *. Also many new mechanism like screw mechanisms,many linkages mechanisms 
 
   
