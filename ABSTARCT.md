@@ -9,18 +9,23 @@
 
  IN BRIEF
   our prototype consists of components
-     truck frame
-     conterweight
-     carriage
-     power source
-     mast
+    *. truck frame
+    *. conterweight
+    *. carriage
+    *. power source
+    *. mast
 
-TRUCK FRAME:-which acts as the base of machine 
-COUNTER WEIGHT:-the aim of counter weight is to counter balance the load that s being lifted
-POWER SOURCE:-power is driven from battery.
-CARRIAGE:-It serves as a base to the forklift. The coverageis fixed to the mast so that it mives upwards and downwards.
-MAST:- It is a vetical part that helps in lifting up and down
+1.TRUCK FRAME:-which acts as the base of machine 
+
+2.COUNTER WEIGHT:-the aim of counter weight is to counter balance the load that s being lifted
+
+3.POWER SOURCE:-power is driven from battery.
+
+4.CARRIAGE:-It serves as a base to the forklift. The coverageis fixed to the mast so that it mives upwards and downwards.
+
+5.MAST:- It is a vetical part that helps in lifting up and down
  the goods.
+
            And one of the mechanism involved in our module is screw mechanism which helps in lifting goods up and down.
 Locomotion is achieved through wheels which runs by DC motor and are able to control our prototype through simulink model
 which is build and deployed to aurdino. We have used MIT app through which we are controlling our prototype. 
