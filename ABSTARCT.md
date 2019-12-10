@@ -27,10 +27,10 @@ which is build and deployed to aurdino. We have used MIT app through which we ar
 
 
 We learnt many things from this course
-  *Role of an engineer and how he/she solves real world problems.
-  *We learnt many new apps and software like autodesk inventor,MIT app,gnatt,linkage,matlab (simulink model)etc.
-  *About engineering ethics.
-  *Team cordination,Restricting ourselves to deadlines.
+  *. Role of an engineer and how he/she solves real world problems.
+  *. We learnt many new apps and software like autodesk inventor,MIT app,gnatt,linkage,matlab (simulink model)etc.
+  *. About engineering ethics.
+  *. Team cordination,Restricting ourselves to deadlines.
 
 
 
